@@ -23,11 +23,11 @@ When your scheduled payday falls on a weekend or a public holiday, Pay Day autom
 
 ## Pages & Legal
 
-* [Privacy Policy](./)
-* [Support & Help Center](./support)
+* [Privacy Policy](./privacy-policy.md)
+* [Support & Help Center](./support.md)
 
 ---
 
 ## Contact & Support
 
-Have a question, feedback, or need help with the app? Visit our [Support Page](./support)
+Have a question, feedback, or need help with the app? Visit our [Support Page](./support.md)
